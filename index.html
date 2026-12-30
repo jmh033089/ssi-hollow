@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join SSI-HOLLOW — 7 Days to Die (The Hollow Overhaul)</title>
+  <meta property="og:title" content="Join SSI-HOLLOW — 7D2D The Hollow Overhaul" />
+  <meta property="og:description" content="1-Click Steam Join for SSI-HOLLOW (Gegacugo Valley 8K · Auto-Failover Active · No Password)" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1b2430 0%, #0d1117 70%);
+      color: #e6edf3;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 16px;
+      max-width: 520px;
+      width: 100%;
+      padding: 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.15);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    .sub { color: #8b949e; font-size: 14px; margin-bottom: 22px; line-height: 1.5; }
+    .join-btn {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #06140c;
+      font-weight: 800;
+      font-size: 16px;
+      text-decoration: none;
+      padding: 15px 20px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      transition: transform 0.12s ease, filter 0.12s ease;
+    }
+    .join-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .box {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 14px;
+      text-align: left;
+      margin-bottom: 12px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 0;
+    }
+    .row + .row { border-top: 1px solid #21262d; }
+    .label { color: #8b949e; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #f0f6fc; word-break: break-all; }
+    .copy-btn {
+      background: #21262d;
+      color: #c9d1d9;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .copy-btn:hover { background: #30363d; }
+    .note { color: #8b949e; font-size: 12px; margin-top: 14px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">Auto-Failover Active</div>
+    <h1>SSI-HOLLOW</h1>
+    <p class="sub">7 Days to Die — The Hollow Overhaul<br/>Gegacugo Valley (8K High-POI Center Forest) · 24/7 Protected Traders · No Password</p>
+
+    <a class="join-btn" id="joinBtn" href="steam://connect/147.185.221.222:19295">Launch Steam &amp; Join SSI-HOLLOW</a>
+
+    <div class="box">
+      <div class="row">
+        <div>
+          <div class="label">Direct IP : Port</div>
+          <div class="val">147.185.221.222:19295</div>
+        </div>
+        <button class="copy-btn" onclick="copyText('147.185.221.222', this)">Copy IP</button>
+      </div>
+      <div class="row">
+        <div>
+          <div class="label">Hostname : Port</div>
+          <div class="val">substrate-simulations.tun.ply.gg:19295</div>
+        </div>
+        <button class="copy-btn" onclick="copyText('substrate-simulations.tun.ply.gg', this)">Copy Host</button>
+      </div>
+      <div class="row">
+        <div>
+          <div class="label">Port</div>
+          <div class="val">19295</div>
+        </div>
+        <button class="copy-btn" onclick="copyText('19295', this)">Copy Port</button>
+      </div>
+    </div>
+
+    <p class="note">
+      If Steam didn't open automatically, click the green button above or open 7D2D → <strong>Join a Game → Connect to IP</strong> with the address &amp; port above.
+    </p>
+  </div>
+
+  <script>
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        window.location.href = "steam://connect/147.185.221.222:19295";
+      }, 250);
+    });
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(function () {
+        var orig = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(function () { btn.textContent = orig; }, 1400);
+      });
+    }
+  </script>
+</body>
+</html>
